@@ -73,7 +73,7 @@
 | 🩺 **Digital Twin Challenge 2026** | Happiest Health *(Unstop)* | [Type 2 Diabetes Digital Twin](https://github.com/SanchitKRai/Type2Diabetes-DigitalTwin) · [Live](https://type2diabetes-digitaltwin.streamlit.app/) | Oct 18, 2026 | Submitted |
 | 🛡️ **Future Health Digital Innovation** | Hack2skill *(Hybrid)* | [LOC — Men's Health Check](https://github.com/SanchitKRai/future-health-male-triage) | Nov 20, 2026 | Submitted |
 | 🧬 **College Society Challenge** | University Challenge | [BIOVERSE](https://github.com/SanchitKRai/BIOVERSE) | Oct 2026 | Built |
-| 🏥 **Build 2036** | TiE Global Summit 2026 *(Hybrid)* | [Healthspan Passport](https://github.com/SanchitKRai/Healthspan-Passport) · [Live](https://frontend-tau-murex-6pqd8vtg90.vercel.app) | Nov 30, 2026 | Building |
+| 🏥 **Build 2036** | TiE Global Summit 2026 *(Hybrid)* | [Healthspan Passport](https://github.com/SanchitKRai/Healthspan-Passport) · [Live](https://frontend-tau-murex-6pqd8vtg90.vercel.app) | Nov 30, 2026 | Submitted |
 | 🎙️ **Build with Google Gemini** | Google / Hack2skill *(Virtual)* | **VyaparFlow** — *Voice-Driven Agentic Workflow Automation* | Dec 03, 2026 | Building |
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
