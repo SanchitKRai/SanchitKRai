@@ -1,8 +1,8 @@
 # Sanchit Kumar Rai
 
-I'm a B.Sc. Life Sciences student at the University of Delhi (Delhi, India). **I'm looking for an internship in data science, computational biology or clinical AI.**
+I'm a B.Sc. Life Sciences student at the University of Delhi with interests in data science, computational biology and clinical AI.
 
-I build full-stack apps that help people explore biological, clinical and sports data. My projects range from forecasting with messy CSVs to turning blood reports into FHIR records and exploring protein structures in 3D.
+I build full-stack apps to explore biological, clinical and sports data. My projects include visualizing protein structures in 3D, converting blood reports into FHIR records and analyzing cricket performance.
 
 [Portfolio](https://www.sanchitkrai.me/) · [LinkedIn](https://www.linkedin.com/in/sanchit-kumar-rai/) · [BioEdge India](https://bioedgeindia.vercel.app/) · [GitHub](https://github.com/SanchitKRai)
 
